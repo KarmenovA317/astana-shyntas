@@ -1,0 +1,106 @@
+{
+  "source": "scripts/brand/source/logo-original.png",
+  "palette_dark_to_light": [
+    {
+      "hex": "#253782",
+      "share": 0.091
+    },
+    {
+      "hex": "#5371A7",
+      "share": 0.116
+    },
+    {
+      "hex": "#3E76EF",
+      "share": 0.137
+    },
+    {
+      "hex": "#7EACC8",
+      "share": 0.161
+    },
+    {
+      "hex": "#65C1F7",
+      "share": 0.233
+    },
+    {
+      "hex": "#9FE1E9",
+      "share": 0.262
+    }
+  ],
+  "mountain_left": {
+    "pts": [
+      [
+        102,
+        377
+      ],
+      [
+        199,
+        317
+      ],
+      [
+        311,
+        377
+      ]
+    ],
+    "c_hi": "#3F6EDC",
+    "c_lo": "#7CD4F2"
+  },
+  "mountain_right": {
+    "pts": [
+      [
+        312,
+        381
+      ],
+      [
+        452,
+        308
+      ],
+      [
+        531,
+        381
+      ]
+    ],
+    "c_hi": "#72C6EE",
+    "c_lo": "#5DA5EA"
+  },
+  "floor_top": {
+    "l": [
+      284,
+      52.0
+    ],
+    "c": [
+      328,
+      53.0
+    ],
+    "r": [
+      354,
+      53.0
+    ],
+    "t": 5.76,
+    "cl": "#38568C",
+    "cr": "#3B5C8E"
+  },
+  "floor_bottom": {
+    "l": [
+      239,
+      318.5
+    ],
+    "c": [
+      316,
+      340.5
+    ],
+    "r": [
+      372,
+      326.0
+    ],
+    "t": 7.92,
+    "cl": "#A2E3E5",
+    "cr": "#A4E6E7"
+  },
+  "wordmark_ink": "#020202",
+  "floors": 11,
+  "mountains": 2,
+  "mark_viewbox": [
+    441,
+    347
+  ]
+}
