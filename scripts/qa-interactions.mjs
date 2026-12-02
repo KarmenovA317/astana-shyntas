@@ -30,7 +30,7 @@ for (const vp of [{ n: 'desktop', w: 1440, h: 900, m: false }, { n: 'mobile', w:
   // 2. технологии: переключение режимов
   await p.locator('#advantages').scrollIntoViewIfNeeded()
   await wait(p, 900)
-  await p.getByRole('tab', { name: 'Морозостойкость' }).click()
+  await p.getByRole('tab', { name: /Морозо\u00AD?стойкость/ }).click()
   await wait(p, 1400)
   r.advFrost = /−40 °C/.test(await p.locator('#adv-panel').textContent())
   r.advFrostFx = (await p.locator('#advantages [data-fx="frost"]').count()) === 1

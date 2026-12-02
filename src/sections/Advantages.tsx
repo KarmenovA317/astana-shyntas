@@ -9,7 +9,7 @@ import { partLegend, partsByMode, type AdvMode } from '../lib/profileParts'
 const modes: { id: AdvMode; tab: string; value: string; title: string; text: string; facts: string[] }[] = [
   {
     id: 'noise',
-    tab: 'Шумоизоляция',
+    tab: 'Шумо\u00ADизоляция',
     value: '−42 дБ',
     title: 'Улица остаётся за стеклом',
     text: 'Двухкамерный стеклопакет со стёклами разной толщины и три контура уплотнителей гасят шум трассы до уровня тихой комнаты.',
@@ -17,7 +17,7 @@ const modes: { id: AdvMode; tab: string; value: string; title: string; text: str
   },
   {
     id: 'frost',
-    tab: 'Морозостойкость',
+    tab: 'Морозо\u00ADстойкость',
     value: '−40 °C',
     title: 'Рама не промерзает зимой',
     text: 'Полиамидный терморазрыв разделяет наружную и внутреннюю части профиля. Холод не проходит по металлу, на раме и стекле нет конденсата и наледи.',
@@ -106,7 +106,7 @@ export default function Advantages() {
                 ))}
               </ul>
               <div className="mt-auto pt-8">
-                <button type="button" className="btn-ghost" onClick={() => openConsult(`Технологии: ${cur.tab.toLowerCase()}`)}>
+                <button type="button" className="btn-ghost" onClick={() => openConsult(`Технологии: ${cur.tab.replace(/\u00AD/g, '').toLowerCase()}`)}>
                   Подобрать систему с инженером
                 </button>
               </div>
